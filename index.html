@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>menu lateral izquierdo </title>
+     <style>
+        body {
+            margin: 0;
+            font-family: arial, sans-serif;
+        }
+        /* contenido de la pagina */
+        .contenido {
+            padding: 100;
+            margin-left: 220px;
+            background-color: rgb(224, 140, 28);
+            display:flex;
+            margin: auto;
+            text-align: center;
+        }
+        /* menu lateral izquierdo */
+        nav{
+            position: fixed; /* fijo a izquierda */
+            top: 200;
+            left: 180;
+            width: 120px;
+            height:100vh;
+            background-color: rgb(47, 53, 57);
+            color: rgb(204, 204, 226);
+            padding:10px;
+        }
+        .menu-izquierdo ul {
+            list-style: 30;
+            padding: 10;
+            margin: 20;
+        }
+        .menu-izquierdo ul li {
+            margin: 20px;
+        }
+        .menu-izquierdo ul li a {
+            color: aquamarine;
+            text-decoration: none;
+            display: block;
+            padding: 25px;
+            transition: background 0.3s;
+        }
+        .menu-izquierdo ul li a:hover {
+            background: #444;
+        }
+     </style>
+     </head>
+      <body>
+        <nav>
+        <h1>MENU</h1>
+            <ul>
+                <li><a href="#">principal</a></li>
+                <li><a href="#">sobre mi</a></li>
+                <li><a href="#">habilida</a></li>
+                <li><a href="#">proyectos</a></li>
+                <li><a href="#">contactos</a></li>
+            </ul>
+         </nav>
+    <center>
+    <div>
+       <h1>VICTOR DANIEL OCORO BONILLA</h1>
+    <p>
+        este es el contenido principal de la pagina el menu esta fijo a la izquierda
+    </p>
+    </div>
+</center>
+</html>
+</body>
